@@ -13,6 +13,7 @@ Shift KRS: F
 <img src="https://github.com/user-attachments/assets/25755605-7ca7-41d7-95a3-29c2bdcfd35a" width="300">
 
 ## Spesifikasi API
+Link Github API: https://github.com/adeynt/CI4_Responsi-2_-H1D023057
 API dibangun menggunakan CodeIgniter 4 dan seluruh response menggunakan format standar berikut:
 ```
 {
